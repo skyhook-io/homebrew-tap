@@ -5,21 +5,21 @@
 class Redact < Formula
   desc "Hide secrets in logs, command output and Kubernetes YAML"
   homepage "https://github.com/skyhook-io/redact"
-  version "0.3.0"
+  version "0.4.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/skyhook-io/redact/releases/download/v0.3.0/redact_darwin_amd64.tar.gz"
-      sha256 "f1a3869f4a318aac0a61bde2dccdf4f13d457c9567a46af50499c253ddfe68cb"
+      url "https://github.com/skyhook-io/redact/releases/download/v0.4.0/redact_darwin_amd64.tar.gz"
+      sha256 "9ce166bc055d19f768f9e0afc1a6fc20e01a9235d0244a121162337d3a5a985a"
 
       define_method(:install) do
         bin.install "redact"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/skyhook-io/redact/releases/download/v0.3.0/redact_darwin_arm64.tar.gz"
-      sha256 "5bb106b47cbba52b4d9dd2e4cda7ea95430fbe6f998404c567cb22d938fa331b"
+      url "https://github.com/skyhook-io/redact/releases/download/v0.4.0/redact_darwin_arm64.tar.gz"
+      sha256 "e3e712df7375c16e202feedf4e36f37e9c8579f945f0bb01f948d6649b5d8140"
 
       define_method(:install) do
         bin.install "redact"
@@ -29,15 +29,15 @@ class Redact < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skyhook-io/redact/releases/download/v0.3.0/redact_linux_amd64.tar.gz"
-      sha256 "229c4d42b4609c159cca651f68deef50bd9236b29aa9e7110097bd1266e7907d"
+      url "https://github.com/skyhook-io/redact/releases/download/v0.4.0/redact_linux_amd64.tar.gz"
+      sha256 "24b696685340f2590893de0b92a4a978650b5c66d7a02dca310cce2aa103d702"
       define_method(:install) do
         bin.install "redact"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skyhook-io/redact/releases/download/v0.3.0/redact_linux_arm64.tar.gz"
-      sha256 "60bd32955ae3f579ab404c4badc19f3a1a01b067cb2b2d10265f785561da8e4b"
+      url "https://github.com/skyhook-io/redact/releases/download/v0.4.0/redact_linux_arm64.tar.gz"
+      sha256 "fa7e7bfaf5ac27e406d916217fbd31a7f949e4d2a6f37bf446f81ba41ca03efc"
       define_method(:install) do
         bin.install "redact"
       end
