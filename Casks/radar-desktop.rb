@@ -1,6 +1,6 @@
 cask "radar-desktop" do
-  version "1.24.1"
-  sha256 "37b1614ee4f14bcea665fff82693272d9706565c63a743bef5233db26a7462ef"
+  version "1.25.0"
+  sha256 "a89923216fd0cb77d870fa16e41ec1191e9266d1333e37b8b3302c39cbe21cea"
 
   url "https://github.com/skyhook-io/radar/releases/download/v#{version}/radar-desktop_v#{version}_darwin_universal.zip"
   name "Radar"
