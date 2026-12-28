@@ -5,13 +5,13 @@
 class Radar < Formula
   desc "Modern Kubernetes visibility — topology, traffic, and Helm management"
   homepage "https://github.com/skyhook-io/radar"
-  version "1.25.0"
+  version "1.25.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/skyhook-io/radar/releases/download/v1.25.0/radar_v1.25.0_darwin_amd64.tar.gz"
-      sha256 "967fd8085d0a15bce96689e7773d24d47ce7e1e99b9d62d4233aa3f3e57a83e5"
+      url "https://github.com/skyhook-io/radar/releases/download/v1.25.1/radar_v1.25.1_darwin_amd64.tar.gz"
+      sha256 "85bffb0b24955e6986db4cdf5105060abb22a94278bc1cb3f2e10f7b26cbfe61"
 
       define_method(:install) do
         bin.install "kubectl-radar"
@@ -19,8 +19,8 @@ class Radar < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/skyhook-io/radar/releases/download/v1.25.0/radar_v1.25.0_darwin_arm64.tar.gz"
-      sha256 "ec4e5699afc64477e40c964a7e923329b75b785ec5c62cc0b080186553a838ba"
+      url "https://github.com/skyhook-io/radar/releases/download/v1.25.1/radar_v1.25.1_darwin_arm64.tar.gz"
+      sha256 "1d2b47bc8cdf03146a2fe46e2654fba437ffd9d8576deab4ad746d8be4c4bcfe"
 
       define_method(:install) do
         bin.install "kubectl-radar"
@@ -31,16 +31,16 @@ class Radar < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skyhook-io/radar/releases/download/v1.25.0/radar_v1.25.0_linux_amd64.tar.gz"
-      sha256 "956f991734142d8225ea2b6de717295792b65cf4adf39bec929dbfd27ed09596"
+      url "https://github.com/skyhook-io/radar/releases/download/v1.25.1/radar_v1.25.1_linux_amd64.tar.gz"
+      sha256 "d388c4d10f381031ecf0c458b61187ed285cec4462de9624d31fb7670bcc81b8"
       define_method(:install) do
         bin.install "kubectl-radar"
         bin.install_symlink "kubectl-radar" => "radar"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skyhook-io/radar/releases/download/v1.25.0/radar_v1.25.0_linux_arm64.tar.gz"
-      sha256 "4dcfc0cf7cd330a7a068120577de47f6043e7c777edc04a417b0352b83fb3141"
+      url "https://github.com/skyhook-io/radar/releases/download/v1.25.1/radar_v1.25.1_linux_arm64.tar.gz"
+      sha256 "67a52db52c1ab01c67ac28065ad977fecf491c9ad27b13a9b6e4895d2d94cfbc"
       define_method(:install) do
         bin.install "kubectl-radar"
         bin.install_symlink "kubectl-radar" => "radar"
